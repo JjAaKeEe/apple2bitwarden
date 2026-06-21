@@ -1,0 +1,14 @@
+Title,URL,Username,Password,Notes,OTPAuth
+Example,https://example.com,user@example.test,"p,a,s,s","note, with comma",
+QuoteTest,https://quotes.com,user,"pa""ss","note with ""quote""",
+Multiline,https://multi.com,user,password,"line one
+line two",
+NoURL,,user,password,missing url,
+NoTitle,https://notitle.com,user,password,,
+TOTP,https://totp.com,user,password,,otpauth://totp/TOTP:user?secret=ABC123&issuer=TOTP
+MalformedTOTP,https://bad-totp.com,user,password,,ABC123SECRET
+Unicode Tïtlé,https://unicode.com,üser,"sëcrét",Ünïcøde note,
+EmojiNote,https://emoji.com,user,password,"emoji 🎉 note",
+LeadSpacePw,https://lead.com,user, leadingspace,note,
+TrailSpacePw,https://trail.com,user,trailingspace ,note,
+,,,,both title and url blank,

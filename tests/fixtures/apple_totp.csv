@@ -1,0 +1,4 @@
+Title,URL,Username,Password,Notes,OTPAuth
+ValidTOTP,https://valid.com,user,password,,otpauth://totp/Valid:user?secret=ABC123&issuer=Valid
+MalformedTOTP,https://bad.com,user,password,,ABC123SECRET
+NoTOTP,https://none.com,user,password,,

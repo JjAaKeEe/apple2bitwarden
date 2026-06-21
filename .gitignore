@@ -1,0 +1,27 @@
+# Never commit real password exports, generated imports, or reports
+apple-passwords*.csv
+Apple Passwords*.csv
+bitwarden-import*.csv
+bitwarden_import*.csv
+conversion-report*.txt
+*.secret.csv
+*.secrets.csv
+*.private.csv
+/out/
+/tmp-output/
+/scratch/
+
+# Keep committed test fixtures and expected outputs (intent made explicit)
+!tests/fixtures/*.csv
+!tests/expected/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage

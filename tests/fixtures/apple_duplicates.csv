@@ -1,0 +1,7 @@
+Title,URL,Username,Password,Notes,OTPAuth
+Site A,https://dup.com,user@dup.com,pass1,,
+Site A again,https://dup.com,user@dup.com,pass2,,
+Different user,https://dup.com,other@dup.com,pass3,,
+Blank user 1,https://blank.com,,pw1,,
+Blank user 2,https://blank.com,,pw2,,
+Unique,https://unique.com,solo@unique.com,pw,,

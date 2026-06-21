@@ -1,0 +1,3 @@
+folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp
+Apple Passwords Backup,0,login,Example,"note, with comma",,0,https://example.com,user@example.test,"p,a,s,s",
+Apple Passwords Backup,0,login,TOTP Example,,,0,https://totp.example.com,user@example.com,password,otpauth://totp/TOTP:user@example.com?secret=ABC123&issuer=TOTP

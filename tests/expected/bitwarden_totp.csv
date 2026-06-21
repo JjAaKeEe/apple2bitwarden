@@ -1,0 +1,4 @@
+folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp
+Apple Passwords Backup,0,login,ValidTOTP,,,0,https://valid.com,user,password,otpauth://totp/Valid:user?secret=ABC123&issuer=Valid
+Apple Passwords Backup,0,login,MalformedTOTP,,,0,https://bad.com,user,password,
+Apple Passwords Backup,0,login,NoTOTP,,,0,https://none.com,user,password,
