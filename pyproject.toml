@@ -29,6 +29,12 @@ classifiers = [
 ]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/JjAaKeEe/apple2bitwarden"
+Repository = "https://github.com/JjAaKeEe/apple2bitwarden"
+Issues = "https://github.com/JjAaKeEe/apple2bitwarden/issues"
+Changelog = "https://github.com/JjAaKeEe/apple2bitwarden/blob/main/CHANGELOG.md"
+
 [project.scripts]
 apple2bitwarden = "apple2bitwarden.cli:main"
 
